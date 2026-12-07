@@ -22,6 +22,7 @@ import coil3.request.crossfade
 import coil3.request.transitionFactory
 import com.music.innertube.models.YouTubeLocale
 import com.mochyy.mochymusic.backend.CatalogBackend
+import com.mochyy.mochymusic.utils.BotDetectionMitigator
 import com.mochyy.mochymusic.module.catalog.CatalogLocale
 import com.mochyy.mochymusic.module.catalog.IpVersion
 import com.music.innertube.YouTube
